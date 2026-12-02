@@ -1,12 +1,12 @@
-<!-- Dark Night Animated Header with Safe URL Encoding -->
+<!-- Dark Night Animated Header with Bold Name & Exact Title Inside -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,100:0369a1&height=220&section=header&text=MD+RABBI&fontSize=52&fontAlignY=38&fontColor=ffffff&desc=DevOps+%26+Cloud+•+FastAPI+•+Backend+•+Flutter+•+AI+Agent&descSize=18&descAlignY=62&descColor=38bdf8" alt="MD RABBI Header Animation" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,50:1e1b4b,100:0369a1&height=250&section=header&text=MD%20RABBI&fontSize=56&fontAlignY=38&fontColor=ffffff&desc=DevOps%20%26%20Cloud%20%7C%20FastAPI%20%7C%20Backend%20%7C%20Flutter%20%7C%20AI%20Agent&descSize=19&descAlignY=60&descColor=38bdf8" alt="MD RABBI Header Animation" width="100%" />
 </p>
 
 <!-- Typing Focus Subtitle -->
 <p align="center">
   <a href="https://mdrabbi-portfolio.netlify.app/">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&duration=3000&pause=1000&color=9333EA&center=true&vCenter=true&width=800&height=40&lines=%3E_+DevOps+%26+Cloud+Infrastructure+(AWS%2C+GCP%2C+Azure);%3E_+CI%2FCD%2C+Docker%2C+Kubernetes+(K8s)+%26+Terraform;%3E_+FastAPI%2C+Scalable+Backend%2C+Flutter+%26+AI+Agents" alt="Role Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&duration=3000&pause=1000&color=9333EA&center=true&vCenter=true&width=850&height=40&lines=%3E_+DevOps+%26+Cloud+Infrastructure+(AWS%2C+GCP%2C+Azure);%3E_+CI%2FCD%2C+Docker%2C+Kubernetes+(K8s)+%26+Terraform;%3E_+FastAPI%2C+Scalable+Backend%2C+Flutter+%26+AI+Agents" alt="Role Typing SVG" />
   </a>
 </p>
 
@@ -25,16 +25,16 @@
 
 ---
 
-<!-- About Me Section -->
+<!-- Clean Transparent Developer Animation + Intro -->
 <img align="right" alt="Developer Animation" width="280" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" />
 
 ### ⚡ About Me
 
 - ☁️ **DevOps & Cloud Engineer** architecting on **AWS**, **GCP**, and **Azure**
 - 🛠️ Automating environments with **CI/CD**, **Docker**, **Kubernetes (K8s)**, **Terraform**, and **Linux**
-- 🛡️ Ensuring security throughout the deployment lifecycle via **DevSecOps**
+- 🛡️ Ensuring security throughout deployment lifecycles via **DevSecOps**
 - ⚙️ Building robust **Backend** systems using **FastAPI** & **Node.js**
-- 🤖 Developing intelligent, production-ready **AI Agents**
+- 🤖 Developing intelligent, autonomous **AI Agents**
 - 📱 Engineering cross-platform mobile apps with **Flutter**
 - 🌐 Portfolio: **[mdrabbi-portfolio.netlify.app](https://mdrabbi-portfolio.netlify.app/)**
 - 💼 Connect: **[LinkedIn Profile](https://www.linkedin.com/in/md-rabbi-28856339a)**
@@ -46,13 +46,13 @@
 ### ☁️ DevOps, Cloud & DevSecOps
 
 <p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" alt="Linux" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" alt="Kubernetes (K8s)" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/terraform/terraform-original.svg" alt="Terraform" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" alt="AWS" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" alt="GCP" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" alt="Azure" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-plain.svg" alt="Kubernetes (K8s)" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/terraform/terraform-original.svg" alt="Terraform" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="AWS" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/googlecloud/googlecloud-original.svg" alt="GCP" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/azure/azure-original.svg" alt="Azure" width="40" height="40"/>
 </p>
 
 <p align="left">
@@ -66,10 +66,11 @@
 ### 💻 Backend, Mobile & AI
 
 <p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" alt="FastAPI" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" alt="Flutter" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" alt="Dart" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" alt="FastAPI" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flutter/flutter-original.svg" alt="Flutter" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dart/dart-original.svg" alt="Dart" width="40" height="40"/>
 </p>
 
 <p align="left">
@@ -88,5 +89,5 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AA919Rabby&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="AA919Rabby GitHub Stats" />
+  <img src="https://github-readme-stats.demolab.com/api?username=AA919Rabby&show_icons=true&theme=tokyonight&hide_border=true" alt="AA919Rabby GitHub Stats" />
 </p>
