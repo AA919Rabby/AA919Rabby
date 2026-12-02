@@ -1,7 +1,7 @@
-<!-- Dark Night Animated Header with Bold Name & Exact Title Inside -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,50:1e1b4b,100:0369a1&height=250&section=header&text=MD%20RABBI&fontSize=56&fontAlignY=38&fontColor=ffffff&desc=DevOps%20%26%20Cloud%20%7C%20FastAPI%20%7C%20Backend%20%7C%20Flutter%20%7C%20AI%20Agent&descSize=19&descAlignY=60&descColor=38bdf8" alt="MD RABBI Header Animation" width="100%" />
-</p>
+<!-- Animated Header (100% Uptime via Demolab) -->
+<h1 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&size=44&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=550&height=65&lines=MD+RABBI" alt="MD RABBI" />
+</h1>
 
 <!-- Typing Focus Subtitle -->
 <p align="center">
@@ -25,7 +25,7 @@
 
 ---
 
-<!-- Clean Transparent Developer Animation + Intro -->
+<!-- About Me Section -->
 <img align="right" alt="Developer Animation" width="280" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" />
 
 ### ⚡ About Me
@@ -50,7 +50,7 @@
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="40" height="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-plain.svg" alt="Kubernetes (K8s)" width="40" height="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/terraform/terraform-original.svg" alt="Terraform" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="AWS" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/AWS-Dark.svg" alt="AWS" width="40" height="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/googlecloud/googlecloud-original.svg" alt="GCP" width="40" height="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/azure/azure-original.svg" alt="Azure" width="40" height="40"/>
 </p>
@@ -86,8 +86,4 @@
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=AA919Rabby&theme=tokyonight&hide_border=true" alt="AA919Rabby GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.demolab.com/api?username=AA919Rabby&show_icons=true&theme=tokyonight&hide_border=true" alt="AA919Rabby GitHub Stats" />
 </p>
