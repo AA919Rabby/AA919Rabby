@@ -6,7 +6,7 @@
 <!-- Typing Focus Subtitle -->
 <p align="center">
   <a href="https://mdrabbi-portfolio.netlify.app/">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&duration=3000&pause=1000&color=9333EA&center=true&vCenter=true&width=850&height=40&lines=%3E_+DevOps+%26+Cloud+Infrastructure+(AWS%2C+GCP%2C+Azure);%3E_+CI%2FCD%2C+Docker+%26+Terraform;%3E_+FastAPI%2C+Scalable+Backend%2C+Flutter+%26+AI+Agents" alt="Role Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&duration=3000&pause=1000&color=9333EA&center=true&vCenter=true&width=850&height=40&lines=%3E_+DevOps+%26+Cloud+Infrastructure+(AWS%2C+GCP%2C+Azure);%3E_+CI%2FCD%2C+Docker%2C+Kubernetes+%26+Terraform;%3E_+FastAPI%2C+Scalable+Backend%2C+Flutter+%26+AI+Agents" alt="Role Typing SVG" />
   </a>
 </p>
 
@@ -31,7 +31,7 @@
 ### ⚡ About Me
 
 - ☁️ **DevOps & Cloud Engineer** architecting on **AWS**, **GCP**, and **Azure**
-- 🛠️ Automating environments with **CI/CD**, **Docker**, **Terraform**, and **Linux**
+- 🛠️ Automating environments with **CI/CD**, **Docker**, **Kubernetes**, **Terraform**, and **Linux**
 - 🛡️ Ensuring security throughout deployment lifecycles via **DevSecOps**
 - ⚙️ Building robust **Backend** systems using **FastAPI** & **Node.js**
 - 🤖 Developing intelligent, autonomous **AI Agents**
@@ -48,6 +48,7 @@
 <p align="left">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="40" height="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-plain.svg" alt="Kubernetes" width="40" height="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/terraform/terraform-original.svg" alt="Terraform" width="40" height="40"/>
   <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/AWS-Dark.svg" alt="AWS" width="40" height="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/googlecloud/googlecloud-original.svg" alt="GCP" width="40" height="40"/>
